@@ -8,6 +8,7 @@ Benchmark and tuning runs of local AI inference engines on my own hardware. Each
 | --- | --- | --- |
 | [strata-titan-rtx](strata-titan-rtx/REPORT.md) | [Strata](https://github.com/Niko1221/Strata) 0.2.16 (engine 0.1.62), `STRATA_SM75_PERF=1` on one NVIDIA TITAN RTX, Windows 11, ready-made package, Q2_0 pack. Written for [Strata #2197](https://github.com/Niko1221/Strata/issues/2197). | Identical answers with the expert tier frozen (36/36); 17/30 identical in setup's config; decode +2 to +9 % |
 | [strata-2x5060ti](strata-2x5060ti/REPORT.md) | [Strata](https://github.com/Niko1221/Strata) 0.2.20 (engine 0.1.65), standard benchmark on two NVIDIA RTX 5060 Ti 16 GB against one, Windows, ready-made package, Q2_0 pack, MTP drafter. | Two cards: prompt read about 2.1x, decode about 1.5x to 1.8x; six runs, each 21/21 requests and 12/12 sanity checks |
+| [strata-rtx8000](strata-rtx8000/REPORT.md) | [Strata](https://github.com/Niko1221/Strata) 0.2.30 (engine 0.1.79), standard benchmark on one NVIDIA Quadro RTX 8000 48 GB at a 225 W cap, Linux, Qwen4-35B-A3B Unsloth UD-Q6_K_XL, 256K context, MTP drafter. | Decode 112 to 119 tok/s on a short prompt and 100 to 105 after a 16K prompt, prompt read about 1,390 to 1,550 tok/s; four runs, each 21/21 requests and 10/12 sanity checks |
 
 
 Start with the folder's `REPORT.md`. It has the environment, the method, the tables, what was not run, and the limits.
