@@ -11,7 +11,7 @@ This is a different model from the other two folders in this repository (Qwen3.8
 - One NVIDIA Quadro RTX 8000, 48 GB (compute capability 7.5), driver 580.178.04, CUDA runtime 13.0 (per the runner), power limit set to 225 W.
 - A second card, a Quadro P620 (compute capability 6.1), drives the display. The launcher reported it as "Off" for this launch.
 - Intel Xeon W-2145, 91.8 GiB RAM (per the runner), Ubuntu 26.04.1 LTS, kernel 7.0.0-48-generic.
-- Strata Terminal 0.2.30 (`strata --version`: "strata 0.2.30 (build 0.1.79") with the Qwen4 engine 0.1.79 (`0.1.79-linux-x86_64-cuda-cuda13`). The runner's reports give the Strata commit as `68d642db54d4e41054f74ff09d9d173dbcaa446d`.
+- Strata Terminal 0.2.30 with Control 0.1.79 and the Qwen4 engine 0.1.79 (`0.1.79-linux-x86_64-cuda-cuda13`). The runner's reports give the Strata commit as `68d642db54d4e41054f74ff09d9d173dbcaa446d`.
 - Model files on an NVMe SSD (WD PC SN730 256 GB, per the runner).
 - Qwen4-35B-A3B, Unsloth UD-Q6_K_XL, context 262,144, fp16 KV, one slot, picture reader off, MTP drafting, server default effort low, `STRATA_SPEC_COST=1`.
 - Protocol `strata-qwen38-thinking-v1-draft.1`, track `custom`. The suite sends its own sampling with every request (temperature 1.0, top_p 0.95, top_k 20, reasoning_effort xhigh), so the server's effort default does not apply to the measured requests.
